@@ -5,7 +5,7 @@ use warnings;
 
 use Scalar::Util qw/looks_like_number/;
 
-our $VERSION = '2.22';
+our $VERSION = '2.23';
 
 # looks_like_number() accepts "NaN" and "Infinity". NaN is inside any bounds, as every
 # comparison with it is false, and JSON has no infinity ("1e999" is infinite too)
